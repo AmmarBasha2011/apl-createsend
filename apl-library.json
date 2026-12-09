@@ -1,20 +1,20 @@
 {
-  "name": "createsend",
-  "package": "createsend",
-  "version": "1.0.0",
-  "title": "مكتبة createsend — مكتبة createsend للغة APL للغة APL",
-  "description": "مكتبة createsend للغة APL. كلمات عربية للغة APL تلف حزمة createsend.",
-  "entry": "createsend_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "createsend"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "createsend"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-createsend"
+ "name": "createsend",
+ "package": "createsend",
+ "version": "1.0.0",
+ "title": "مكتبة createsend للغة APL",
+ "description": "مكتبة createsend للغة APL. كلمات عربية للغة APL تلف حزمة createsend.",
+ "entry": "createsend_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "createsend"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "createsend"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-createsend"
 }
